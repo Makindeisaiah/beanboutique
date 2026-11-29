@@ -1815,6 +1815,36 @@ img {
     }
 }
 
+/* =====================================
+   ACCESSIBILITY: CONTRAST IMPROVEMENTS
+===================================== */
+
+/* 1. BOUTIQUE text in the header logo */
+.logo span {
+    color: #76513B;
+}
+
+/* Keep the footer logo accent suitable for its dark background */
+.site-footer .logo span {
+    color: #C69A63;
+}
+
+/* 2. Home navigation link and active navigation links */
+.nav-links a:hover,
+.nav-links a.active {
+    color: #76513B;
+}
+
+/* 3. "A Story." text in the homepage hero */
+.hero h1 span {
+    color: #76513B;
+}
+
+/* 4, 5 and 6. Coffee category labels */
+.coffee-item-info > span {
+    color: #76513B;
+}
+
 
 
 
