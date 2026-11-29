@@ -81,7 +81,7 @@ img {
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: var(--accent);
+    color: #76513B;
 }
 
 .nav-button,
@@ -602,7 +602,7 @@ img {
     max-width: 650px;
     margin: 0 auto;
     line-height: 1.8;
-    color: #777;
+    color: #76513B;
 }
 
 .coffee-catalogue {
