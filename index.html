@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover handcrafted coffee blends, brewing equipment and coffee experiences at Bean Boutique."/>
+    <title>Bean Boutique | Exceptional Coffee Experiences</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">BEAN<span>BOUTIQUE.</span></a>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="coffee.html">Coffee</a></li>
+            <li><a href="equipment.html">Equipment</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="offers.html">Offers</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="nav-cart" aria-label="Shopping cart">
+                <span class="cart-icon" aria-hidden="true">🛒</span>
+                <span>View Cart</span>
+                <span class="cart-count" id="cartNavCount" aria-live="polite">0</span>
+            </a>
+        </div>
+    </nav>
+</header>
+
+    <!-- HERO SECTION -->
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">CRAFTED WITH PASSION</p>
+          <h1>Every Cup Tells<span>A Story.</span></h1>
+          <p class="hero-description">Discover carefully selected coffee blends, beautiful brewing equipment and unforgettable coffee experiences.</p>
+          <div class="hero-buttons">
+            <a href="coffee.html" class="primary-button">Discover Our Coffee</a>
+            <a href="events.html" class="secondary-button"> Explore Events </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/hero/hero-coffee.jpg" alt="Freshly brewed specialty coffee in a ceramic cup"/>
+        </div>
+      </section>
+
+      <!-- FEATURED COFFEE -->
+      <section class="featured-section">
+        <div class="section-heading">
+          <p class="eyebrow">OUR COLLECTION</p>
+          <h2>Discover Our Coffee</h2>
+          <p>Carefully selected beans for every coffee lover.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="images/coffee/ethiopian.jpg" alt="Ethiopian coffee beans"/>
+            <div class="product-info">
+              <p class="product-category">SINGLE ORIGIN</p>
+              <h3>Ethiopian Sunrise</h3>
+              <p>Floral notes with hints of citrus and honey.</p>
+              <span class="product-price">€14.00</span>
+              <a href="coffee.html" class="product-link">Discover Product →</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/coffee/colombian.jpg" alt="Colombian specialty coffee"/>
+            <div class="product-info">
+              <p class="product-category">SIGNATURE BLEND</p>
+              <h3>Colombian Reserve</h3>
+              <p>Rich chocolate flavours with caramel sweetness.</p>
+              <span class="product-price">€16.00</span>
+              <a href="coffee.html" class="product-link">Discover Product →</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/coffee/espresso.jpg" alt="Fresh espresso coffee" />
+            <div class="product-info">
+              <p class="product-category">DARK ROAST</p>
+              <h3>Midnight Espresso</h3>
+              <p>Bold flavour with a smooth, lasting finish.</p>
+              <span class="product-price">€18.00</span>
+              <a href="coffee.html" class="product-link">Discover Product →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="about-section">
+        <div class="about-image">
+          <img src="images/hero/coffee-shop.jpg" alt="Warm and welcoming boutique coffee shop"/>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>More Than Just Coffee.</h2>
+          <p>At Bean Boutique, we believe great coffee brings people together. Every blend is carefully selected to deliver quality, character and an unforgettable experience.</p>
+          <a href="events.html" class="primary-button"> Join Our Community </a>
+        </div>
+      </section>
+
+      <!-- EVENTS BANNER -->
+      <section class="events-banner">
+        <p class="eyebrow">EXPERIENCE SOMETHING SPECIAL</p>
+        <h2>Discover the Art of Coffee.</h2>
+        <p>Join our coffee tasting sessions and brewing workshops.</p>
+        <a href="events.html" class="primary-button"> View Upcoming Events </a>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div>
+          <a href="index.html" class="logo"> BEAN<span>BOUTIQUE.</span> </a>
+          <p>Bringing people together, one cup at a time.</p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="coffee.html">Coffee Selection</a>
+          <a href="equipment.html">Brewing Equipment</a>
+          <a href="events.html">Events</a>
+          <a href="offers.html">Special Offers</a>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <p>Email: hello@beanboutique.example</p>
+          <p>Opening Hours: Mon – Sat</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- FIRST VISIT DISCOUNT POPUP -->
+    <div class="newsletter-overlay" id="newsletterPopup">
+      <div class="newsletter-modal">
+        <button class="newsletter-close" id="closeNewsletter" aria-label="Close popup">&times;</button>
+        <div class="newsletter-content">
+          <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+          <h2>Enjoy 10% Off Your First Order.</h2>
+          <p>Join the Bean Boutique community and receive exclusive coffee offers, updates and inspiration.</p>
+          <form id="newsletterForm">
+            <input
+              type="email" id="newsletterEmail" placeholder="Enter your email address" required/>
+            <button type="submit" class="primary-button">Claim My Discount</button>
+          </form>
+
+          <p class="newsletter-note">No spam. Just really good coffee.</p>
+          <p id="newsletterMessage" class="newsletter-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

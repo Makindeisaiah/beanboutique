@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore special coffee offers and monthly coffee subscriptions at Bean Boutique.">
+    <title>Special Offers | Bean Boutique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">BEAN<span>BOUTIQUE.</span></a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="coffee.html">Coffee</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html" class="active">Offers</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart" aria-label="Shopping cart">
+                <span class="cart-icon" aria-hidden="true">🛒</span>
+                <span>View Cart</span>
+                <span class="cart-count" id="cartNavCount" aria-live="polite">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="offers-hero">
+            <p class="eyebrow">SOMETHING SPECIAL FOR COFFEE LOVERS</p>
+            <h1>Good Coffee. Better Offers.</h1>
+            <p>Enjoy exclusive coffee deals and discover a convenient way to enjoy your favourite coffee every month.</p>
+            <a href="#subscriptions" class="offers-hero-button">Explore Subscriptions</a>
+        </section>
+
+        <!-- SPECIAL OFFERS -->
+        <section class="special-offers">
+            <div class="catalogue-heading">
+                <div>
+                    <p class="eyebrow">LIMITED-TIME DEALS</p>
+                    <h2>Special Offers</h2>
+                </div>
+                <p>Exclusive coffee deals</p>
+            </div>
+
+            <div class="offers-grid">
+                <!-- OFFER 1 -->
+                <article class="offer-card">
+                    <img src="images/coffee/ethiopian.jpg" alt="Ethiopian Sunrise coffee">
+                    <div class="offer-card-info">
+                        <span class="offer-label">SPECIAL OFFER</span>
+                        <h3>Ethiopian Sunrise</h3>
+                        <p>Enjoy our floral and citrus speciality coffee at a special introductory price.</p>
+                        <div class="offer-price">
+                            <span class="old-price">€18.00</span>
+                            <strong>€14.00</strong>
+                        </div>
+                        <button type="button" class="coffee-add-button" data-product="Ethiopian Sunrise">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- OFFER 2 -->
+                <article class="offer-card">
+                    <img src="images/coffee/colombian.jpg" alt="Colombian Reserve coffee">
+                    <div class="offer-card-info">
+                        <span class="offer-label">CUSTOMER FAVOURITE</span>
+                        <h3>Colombian Reserve</h3>
+                        <p>Discover rich chocolate and caramel flavours with this special coffee deal.</p>
+                        <div class="offer-price">
+                            <span class="old-price">€20.00</span>
+                            <strong>€16.00</strong>
+                        </div>
+                        <button type="button" class="coffee-add-button" data-product="Colombian Reserve">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- OFFER 3 -->
+                <article class="offer-card">
+                    <img src="images/coffee/velvet-roast.jfif" alt="Velvet Roast coffee">
+                    <div class="offer-card-info">
+                        <span class="offer-label">EXCLUSIVE DEAL</span>
+                        <h3>Velvet Roast</h3>
+                        <p>Enjoy deep roasted flavours with caramel and toasted nut notes.</p>
+                        <div class="offer-price">
+                            <span class="old-price">€23.00</span>
+                            <strong>€19.00</strong>
+                        </div>
+                        <button type="button" class="coffee-add-button" data-product="Velvet Roast">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SUBSCRIPTION INTRODUCTION -->
+        <section class="subscription-intro" id="subscriptions">
+            <p class="eyebrow">YOUR COFFEE, DELIVERED</p>
+            <h2>Meet Your New Coffee Routine.</h2>
+            <p>Subscribe to Bean Boutique and enjoy carefully selected coffee delivered to your doorstep every month. Choose a plan that suits your coffee habits.</p>
+        </section>
+
+        <!-- SUBSCRIPTION PLANS -->
+        <section class="subscription-section">
+            <div class="subscription-grid">
+                <!-- BASIC PLAN -->
+                <article class="subscription-card">
+                    <p class="plan-label">FOR BEGINNERS</p>
+                    <h3>Essential Plan</h3>
+                    <p class="plan-description">A simple way to enjoy quality coffee every month.</p>
+                    <div class="plan-price">
+                        <strong>€15</strong>
+                        <span>/ month</span>
+                    </div>
+                    <ul>
+                        <li>250g speciality coffee</li>
+                        <li>Monthly coffee selection</li>
+                        <li>Brewing recommendations</li>
+                        <li>Monthly delivery</li>
+                    </ul>
+                    <button type="button" class="subscription-button" data-plan="Essential Plan" data-price="15">Choose Essential</button>
+                </article>
+
+                <!-- PREMIUM PLAN -->
+                <article class="subscription-card featured-plan">
+                    <span class="popular-label">MOST POPULAR</span>
+                    <p class="plan-label">FOR COFFEE LOVERS</p>
+                    <h3>Premium Plan</h3>
+                    <p class="plan-description">Discover more flavours with our premium selection.</p>
+                    <div class="plan-price">
+                        <strong>€28</strong>
+                        <span>/ month</span>
+                    </div>
+                    <ul>
+                        <li>500g speciality coffee</li>
+                        <li>Two monthly coffee selections</li>
+                        <li>Exclusive brewing guides</li>
+                        <li>Priority delivery</li>
+                    </ul>
+                    <button type="button" class="subscription-button" data-plan="Premium Plan" data-price="28">Choose Premium</button>
+                </article>
+
+                <!-- DELUXE PLAN -->
+                <article class="subscription-card">
+                    <p class="plan-label">FOR ENTHUSIASTS</p>
+                    <h3>Deluxe Plan</h3>
+                    <p class="plan-description">A complete coffee experience for serious enthusiasts.</p>
+                    <div class="plan-price">
+                        <strong>€45</strong>
+                        <span>/ month</span>
+                    </div>
+                    <ul>
+                        <li>1kg speciality coffee</li>
+                        <li>Exclusive coffee varieties</li>
+                        <li>Premium brewing guides</li>
+                        <li>Priority delivery</li>
+                    </ul>
+                    <button type="button" class="subscription-button" data-plan="Deluxe Plan" data-price="45">Choose Deluxe</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SUBSCRIPTION REGISTRATION MODAL -->
+        <div class="subscription-modal-overlay" id="subscriptionModal" hidden>
+            <div class="subscription-modal">
+                <button type="button" class="subscription-close" id="closeSubscriptionModal" aria-label="Close subscription form">&times;</button>
+                <p class="eyebrow">JOIN BEAN BOUTIQUE</p>
+                <h2>Start Your Subscription</h2>
+                <p id="selectedPlan">Selected Plan</p>
+                <form id="subscriptionForm">
+                    <label for="subscriberName">Full Name</label>
+                    <input type="text" id="subscriberName" placeholder="Enter your full name" required>
+                    <label for="subscriberEmail">Email Address</label>
+                    <input type="email" id="subscriberEmail" placeholder="Enter your email" required>
+                    <label for="subscriberPhone">Phone Number</label>
+                    <input type="tel" id="subscriberPhone" placeholder="Enter your phone number" required>
+                    <p id="subscriptionPrice">Monthly price: €0.00</p>
+                    <button type="submit" class="subscription-button">Submit Subscription</button>
+                    <p id="subscriptionMessage" role="status"></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- SUBSCRIPTION BENEFITS -->
+        <section class="subscription-benefits">
+            <p class="eyebrow">WHY SUBSCRIBE?</p>
+            <h2>More Coffee. More Convenience.</h2>
+            <div class="benefits-grid">
+                <article>
+                    <h3>Fresh Coffee</h3>
+                    <p>Discover carefully selected coffee varieties delivered every month.</p>
+                </article>
+                <article>
+                    <h3>Convenience</h3>
+                    <p>Enjoy your favourite coffee without having to place a new order every time.</p>
+                </article>
+                <article>
+                    <h3>Discover More</h3>
+                    <p>Explore different coffee origins, flavours and brewing experiences.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo">BEAN<span>BOUTIQUE.</span></a>
+                <p>Bringing people together, one cup at a time.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="coffee.html">Coffee Selection</a>
+                <a href="equipment.html">Brewing Equipment</a>
+                <a href="events.html">Events</a>
+                <a href="offers.html">Special Offers</a>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Email: hello@beanboutique.example</p>
+                <p>Opening Hours: Mon – Sat</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bean Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/offers.js"></script>
+
+</body>
+</html>
