@@ -1,180 +1,320 @@
+
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Discover handcrafted coffee blends, brewing equipment and coffee experiences at Bean Boutique."/>
     <title>Bean Boutique | Exceptional Coffee Experiences</title>
-    <!-- External CSS -->
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
 
-  <body>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+
+<body>
+
     <!-- HEADER -->
     <header class="site-header">
-    <nav class="navbar">
-        <a href="index.html" class="logo">BEAN<span>BOUTIQUE.</span></a>
+        <nav class="navbar">
+            <a href="index.html" class="logo">BEAN<span>BOUTIQUE.</span></a>
 
-        <button class="menu-toggle"
-                type="button"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            ☰
-        </button>
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
 
-        <ul class="nav-links">
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="coffee.html">Coffee</a></li>
-            <li><a href="equipment.html">Equipment</a></li>
-            <li><a href="events.html">Events</a></li>
-            <li><a href="offers.html">Offers</a></li>
-        </ul>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="coffee.html">Coffee</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="offers.html">Offers</a></li>
+            </ul>
 
-        <div class="nav-actions">
-            <a href="cart.html" class="nav-cart" aria-label="Shopping cart">
-                <span class="cart-icon" aria-hidden="true">🛒</span>
-                <span>View Cart</span>
-                <span class="cart-count" id="cartNavCount" aria-live="polite">0</span>
-            </a>
-        </div>
-    </nav>
-</header>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart" aria-label="Shopping cart">
+                    <span class="cart-icon" aria-hidden="true">🛒</span>
+                    <span>View Cart</span>
+                    <span class="cart-count" id="cartNavCount" aria-live="polite">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
 
-    <!-- HERO SECTION -->
     <main>
-      <section class="hero">
-        <div class="hero-content">
-          <p class="eyebrow">CRAFTED WITH PASSION</p>
-          <h1>Every Cup Tells<span>A Story.</span></h1>
-          <p class="hero-description">Discover carefully selected coffee blends, beautiful brewing equipment and unforgettable coffee experiences.</p>
-          <div class="hero-buttons">
-            <a href="coffee.html" class="primary-button">Discover Our Coffee</a>
-            <a href="events.html" class="secondary-button"> Explore Events </a>
-          </div>
-        </div>
 
-        <div class="hero-image">
-          <img src="images/hero/hero-coffee.jpg" alt="Freshly brewed specialty coffee in a ceramic cup"/>
-        </div>
-      </section>
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">CRAFTED WITH PASSION</p>
+                <h1>Every Cup Tells<span>A Story.</span></h1>
+                <p class="hero-description">
+                    Discover carefully selected coffee blends, beautiful brewing
+                    equipment and unforgettable coffee experiences.
+                </p>
 
-      <!-- FEATURED COFFEE -->
-      <section class="featured-section">
-        <div class="section-heading">
-          <p class="eyebrow">OUR COLLECTION</p>
-          <h2>Discover Our Coffee</h2>
-          <p>Carefully selected beans for every coffee lover.</p>
-        </div>
-
-        <div class="product-grid">
-          <article class="product-card">
-            <img src="images/coffee/ethiopian.jpg" alt="Ethiopian coffee beans"/>
-            <div class="product-info">
-              <p class="product-category">SINGLE ORIGIN</p>
-              <h3>Ethiopian Sunrise</h3>
-              <p>Floral notes with hints of citrus and honey.</p>
-              <span class="product-price">€14.00</span>
-              <a href="coffee.html" class="product-link">Discover Product →</a>
+                <div class="hero-buttons">
+                    <a href="coffee.html" class="primary-button">Discover Our Coffee</a>
+                    <a href="events.html" class="secondary-button">Explore Events</a>
+                </div>
             </div>
-          </article>
 
-          <article class="product-card">
-            <img src="images/coffee/colombian.jpg" alt="Colombian specialty coffee"/>
-            <div class="product-info">
-              <p class="product-category">SIGNATURE BLEND</p>
-              <h3>Colombian Reserve</h3>
-              <p>Rich chocolate flavours with caramel sweetness.</p>
-              <span class="product-price">€16.00</span>
-              <a href="coffee.html" class="product-link">Discover Product →</a>
+            <div class="hero-image">
+                <img src="images/hero/hero-coffee.jpg"
+                     alt="Freshly brewed specialty coffee in a ceramic cup"/>
             </div>
-          </article>
+        </section>
 
-          <article class="product-card">
-            <img src="images/coffee/espresso.jpg" alt="Fresh espresso coffee" />
-            <div class="product-info">
-              <p class="product-category">DARK ROAST</p>
-              <h3>Midnight Espresso</h3>
-              <p>Bold flavour with a smooth, lasting finish.</p>
-              <span class="product-price">€18.00</span>
-              <a href="coffee.html" class="product-link">Discover Product →</a>
+        <!-- FEATURED COFFEE -->
+        <section class="featured-section">
+            <div class="section-heading">
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>Discover Our Coffee</h2>
+                <p>Carefully selected beans for every coffee lover.</p>
             </div>
-          </article>
-        </div>
-      </section>
 
-      <!-- ABOUT SECTION -->
-      <section class="about-section">
-        <div class="about-image">
-          <img src="images/hero/coffee-shop.jpg" alt="Warm and welcoming boutique coffee shop"/>
-        </div>
-        <div class="about-content">
-          <p class="eyebrow">OUR STORY</p>
-          <h2>More Than Just Coffee.</h2>
-          <p>At Bean Boutique, we believe great coffee brings people together. Every blend is carefully selected to deliver quality, character and an unforgettable experience.</p>
-          <a href="events.html" class="primary-button"> Join Our Community </a>
-        </div>
-      </section>
+            <div class="product-grid">
 
-      <!-- EVENTS BANNER -->
-      <section class="events-banner">
-        <p class="eyebrow">EXPERIENCE SOMETHING SPECIAL</p>
-        <h2>Discover the Art of Coffee.</h2>
-        <p>Join our coffee tasting sessions and brewing workshops.</p>
-        <a href="events.html" class="primary-button"> View Upcoming Events </a>
-      </section>
+                <article class="product-card">
+                    <img src="images/coffee/ethiopian.jpg" alt="Ethiopian coffee beans"/>
+                    <div class="product-info">
+                        <p class="product-category">SINGLE ORIGIN</p>
+                        <h3>Ethiopian Sunrise</h3>
+                        <p>Floral notes with hints of citrus and honey.</p>
+                        <span class="product-price">€14.00</span>
+                        <a href="coffee.html" class="product-link">Discover Product →</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/coffee/colombian.jpg" alt="Colombian specialty coffee"/>
+                    <div class="product-info">
+                        <p class="product-category">SIGNATURE BLEND</p>
+                        <h3>Colombian Reserve</h3>
+                        <p>Rich chocolate flavours with caramel sweetness.</p>
+                        <span class="product-price">€16.00</span>
+                        <a href="coffee.html" class="product-link">Discover Product →</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/coffee/espresso.jpg" alt="Fresh espresso coffee"/>
+                    <div class="product-info">
+                        <p class="product-category">DARK ROAST</p>
+                        <h3>Midnight Espresso</h3>
+                        <p>Bold flavour with a smooth, lasting finish.</p>
+                        <span class="product-price">€18.00</span>
+                        <a href="coffee.html" class="product-link">Discover Product →</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section">
+            <div class="about-image">
+                <img src="images/hero/coffee-shop.jpg"
+                     alt="Warm and welcoming boutique coffee shop"/>
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>More Than Just Coffee.</h2>
+                <p>
+                    At Bean Boutique, we believe great coffee brings people
+                    together. Every blend is carefully selected to deliver
+                    quality, character and an unforgettable experience.
+                </p>
+                <a href="events.html" class="primary-button">Join Our Community</a>
+            </div>
+        </section>
+
+        <!-- EVENTS BANNER -->
+        <section class="events-banner">
+            <p class="eyebrow">EXPERIENCE SOMETHING SPECIAL</p>
+            <h2>Discover the Art of Coffee.</h2>
+            <p>Join our coffee tasting sessions and brewing workshops.</p>
+            <a href="events.html" class="primary-button">View Upcoming Events</a>
+        </section>
+
+        <!-- LOCATION SECTION -->
+        <section class="location-section" id="location">
+            <div class="location-content">
+                <span class="section-subtitle">Visit Us</span>
+                <h2>Find Your Way to Bean Boutique</h2>
+                <p>
+                    Stop by for freshly brewed coffee, delicious flavours
+                    and a relaxing atmosphere in Cocody, Abidjan.
+                </p>
+            </div>
+
+            <div class="location-map">
+                <iframe
+                    src="https://www.google.com/maps?q=Cocody%2C+Abidjan%2C+C%C3%B4te+d%27Ivoire&output=embed"
+                    title="Bean Boutique location in Cocody, Abidjan"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+
+<!-- FAQ SECTION -->
+<section class="faq-section" id="faq">
+    <div class="faq-heading">
+        <p class="eyebrow">GOT QUESTIONS?</p>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about Bean Boutique.</p>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+                What types of coffee do you offer?
+                <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+                <p>We offer a selection of single-origin coffees, signature blends and dark roasts to suit different tastes.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+                Do you sell coffee brewing equipment?
+                <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+                <p>Yes. Our collection includes coffee grinders, French presses, brewing tools and other equipment.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+                Can I attend your coffee workshops?
+                <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+                <p>Yes. You can explore upcoming coffee tasting sessions and workshops on our Events page.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+                Do you offer coffee subscriptions?
+                <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+                <p>Yes. We offer different subscription plans for customers who enjoy regular coffee deliveries.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+                Where is Bean Boutique located?
+                <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+                <p>Bean Boutique is presented as a coffee shop located in Cocody, Abidjan, Côte d'Ivoire.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
     </main>
 
     <!-- FOOTER -->
     <footer class="site-footer">
-      <div class="footer-content">
-        <div>
-          <a href="index.html" class="logo"> BEAN<span>BOUTIQUE.</span> </a>
-          <p>Bringing people together, one cup at a time.</p>
+    <div class="footer-content">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+            <a href="index.html" class="logo">BEAN<span>BOUTIQUE.</span></a>
+            <p>Bringing people together, one cup at a time.</p>
         </div>
 
-        <div>
-          <h3>Explore</h3>
-          <a href="coffee.html">Coffee Selection</a>
-          <a href="equipment.html">Brewing Equipment</a>
-          <a href="events.html">Events</a>
-          <a href="offers.html">Special Offers</a>
+        <!-- EXPLORE -->
+        <div class="footer-explore">
+            <h3>Explore</h3>
+            <a href="coffee.html">Coffee Selection</a>
+            <a href="equipment.html">Brewing Equipment</a>
+            <a href="events.html">Events</a>
+            <a href="offers.html">Special Offers</a>
         </div>
 
-        <div>
-          <h3>Contact</h3>
-          <p>Email: hello@beanboutique.example</p>
-          <p>Opening Hours: Mon – Sat</p>
+        <!-- CONTACT -->
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p>Email: hello@beanboutique.example</p>
+            <p>Opening Hours: Mon – Sat</p>
         </div>
-      </div>
 
-      <div class="footer-bottom">
+        <!-- SOCIAL MEDIA -->
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
         <p>&copy; 2026 Bean Boutique. All rights reserved.</p>
-      </div>
+    </div>
     </footer>
 
     <!-- FIRST VISIT DISCOUNT POPUP -->
     <div class="newsletter-overlay" id="newsletterPopup">
-      <div class="newsletter-modal">
-        <button class="newsletter-close" id="closeNewsletter" aria-label="Close popup">&times;</button>
-        <div class="newsletter-content">
-          <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
-          <h2>Enjoy 10% Off Your First Order.</h2>
-          <p>Join the Bean Boutique community and receive exclusive coffee offers, updates and inspiration.</p>
-          <form id="newsletterForm">
-            <label for="newsletterEmail">Email address</label>
-            <input
-              type="email" id="newsletterEmail" placeholder="Enter your email address" required/>
-            <button type="submit" class="primary-button">Claim My Discount</button>
-          </form>
+        <div class="newsletter-modal">
+            <button class="newsletter-close"
+                    id="closeNewsletter"
+                    aria-label="Close popup">&times;</button>
 
-          <p class="newsletter-note">No spam. Just really good coffee.</p>
-          <p id="newsletterMessage" class="newsletter-message" aria-live="polite"></p>
+            <div class="newsletter-content">
+                <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+                <h2>Enjoy 10% Off Your First Order.</h2>
+                <p>
+                    Join the Bean Boutique community and receive exclusive
+                    coffee offers, updates and inspiration.
+                </p>
+
+                <form id="newsletterForm">
+                    <label for="newsletterEmail">Email address</label>
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Enter your email address"
+                        required/>
+                    <button type="submit" class="primary-button">Claim My Discount</button>
+                </form>
+
+                <p class="newsletter-note">No spam. Just really good coffee.</p>
+                <p id="newsletterMessage" class="newsletter-message" aria-live="polite"></p>
+            </div>
         </div>
-      </div>
     </div>
 
-    <!-- JavaScript -->
+    <!-- JAVASCRIPT -->
     <script src="js/script.js"></script>
     <script src="js/cart.js"></script>
-  </body>
+
+</body>
 </html>

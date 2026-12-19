@@ -133,3 +133,18 @@ document.addEventListener("DOMContentLoaded", function () {
         filterCoffee();
     }
 });
+
+
+/* FAQ ACCORDION */
+document.querySelectorAll(".faq-question").forEach(button => {
+    button.addEventListener("click", () => {
+        const answer = button.nextElementSibling;
+        const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+        button.setAttribute("aria-expanded", String(!isExpanded));
+        answer.hidden = isExpanded;
+
+        button.querySelector(".faq-icon").textContent =
+            isExpanded ? "+" : "−";
+    });
+});
